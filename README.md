@@ -1,4 +1,5 @@
 In this source code i used these two principles:
+
   (i) **Single Responsibility Princples(SRP)**
   (ii) **Open/Closed Principles(OCP)**
 
@@ -6,7 +7,7 @@ In this source code i used these two principles:
   - Each class only sdoes one job
   - For instance, the UnderGraduateStudent, GraduateStudent, and PartTimeStudent, each of these classes focuses on their own calculateTuition logic and student details
   - The Builder classes only handles the creation of objects
-  - This makes it easier to read, and change the code, for example, if i want to change the calculateTution logic for the PartTimeStudent, i can just change the overriden abstract  calculateTution method in the PartTimeStudent class without making changes to other classes
+  - This makes it easier to read, and change the code, for example, if i want to change the calculateTution logic for the PartTimeStudent, i can just change the overriden abstract  calculateTution method in the        PartTimeStudent class without making changes to other classes
   
 <p><u>Open/Closed Principles(OCP)</u></p>
   - This principle means classes should be open for extension but closed for modification
